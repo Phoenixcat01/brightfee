@@ -1,0 +1,12 @@
+{
+    "name": "brightfee",
+    "private": true,
+    "packageManager": "pnpm@9.15.0",
+    "scripts": {
+        "dev:api": "pnpm --filter @brightfee/api dev",
+        "dev:web": "pnpm --filter @brightfee/web dev",
+        "dev:mobile": "pnpm --filter @brightfee/mobile start",
+        "build:web": "pnpm --filter @brightfee/web build",
+        "typecheck": "pnpm -r typecheck"
+    }
+}
